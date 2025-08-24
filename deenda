@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suds Up Solar</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+</head>
+
+<body>
+  <nav class="container-fluid">
+    <ul>
+      <li><strong>Suds Up Solar</strong></li>
+    </ul>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact" role="button">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <div class="grid">
+      <section>
+        <hgroup>
+          <h2>Veteran-Owned Solar Panel Cleaning</h2>
+          <h3>Locally owned and professionally insured</h3>
+        </hgroup>
+        <p>
+          Suds Up Solar offers expert solar panel cleaning services across the region. Proudly veteran-owned,
+          fully insured, and committed to delivering quality service that protects your investment and boosts performance.
+        </p>
+        <figure>
+          <img src="https://chat.openai.com/cdn-cgi/image/width=1080,quality=75/https://images.openai.com/blob/a9dbe3fd-4b6b-465a-84b0-26efd94a47fc" alt="Suds Up Solar Logo and Flyer" />
+          <figcaption>
+            <a href="#" target="_blank">Our Flyer</a>
+          </figcaption>
+        </figure>
+        <h3 id="services">Service Hours</h3>
+        <p>
+          <strong>Sun-Wed:</strong> 3:00 PM – 8:00 PM<br>
+          <strong>Thurs-Sat:</strong> 7:00 AM – 8:00 PM
+        </p>
+        <h3>Why Choose Us?</h3>
+        <p>
+          We are a registered LLC with full business insurance. We take pride in being locally operated and veteran-owned.
+        </p>
+
+        <h3 id="about">About Suds Up Solar</h3>
+        <p>
+          Suds Up Solar was founded by a proud U.S. military veteran with a passion for clean energy and cleaner communities. We understand the value of hard work, discipline, and precision — and we bring that same ethic to every solar panel we clean.
+        </p>
+        <p>
+          Based locally, we care deeply about our neighbors and our environment. That’s why we use eco-friendly methods that protect your solar investment and maximize energy efficiency. With full business insurance, you can feel confident knowing your home or business is in safe, experienced hands.
+        </p>
+        <p>
+          Whether you're a homeowner or a commercial client, Suds Up Solar is here to help you get the most out of your solar panels — all while supporting a veteran-owned small business.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <section aria-label="Subscribe example">
+    <div class="container">
+      <article>
+        <hgroup>
+          <h2>Contact Us</h2>
+          <h3>We'd love to hear from you</h3>
+        </hgroup>
+        <form class="grid">
+          <input type="text" id="firstname" name="firstname" placeholder="Your name" aria-label="Name" required />
+          <input type="email" id="email" name="email" placeholder="Your email" aria-label="Email" required />
+          <button type="submit" onclick="event.preventDefault()">Send</button>
+        </form>
+        <p><strong>Phone:</strong> <a href="tel:6198236057">619-823-6057</a></p>
+        <p><strong>Email:</strong> <a href="mailto:sudsupsolar@gmail.com">sudsupsolar@gmail.com</a></p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="container">
+    <small>
+      <a href="#about">About</a> • <a href="#contact">Contact</a>
+    </small>
+  </footer>
+</body>
+
+</html>
